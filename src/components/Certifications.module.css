@@ -1,0 +1,95 @@
+.certs {
+  position: relative; z-index: 2;
+  padding: 8rem 5vw;
+  background: linear-gradient(to bottom, transparent, rgba(255,107,43,0.03) 50%, transparent);
+}
+.inner { max-width: 1300px; margin: 0 auto; }
+.header { margin-bottom: 4rem; }
+.tag {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 1rem; display: block;
+}
+.tag span { opacity: 0.5; margin-right: 0.5rem; }
+.heading {
+  font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900; line-height: 1.1; color: var(--white);
+}
+.heading em { font-style: italic; color: var(--orange); }
+
+.certsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.2rem; margin-bottom: 3rem;
+}
+
+.certCard {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px; padding: 1.8rem;
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease; position: relative; overflow: hidden;
+}
+.certCard::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(to right, var(--orange), var(--blue-accent));
+  transform: scaleX(0); transition: transform 0.4s ease;
+  transform-origin: left;
+}
+.certCard:hover { border-color: var(--orange-glow); transform: translateY(-5px); box-shadow: 0 16px 48px rgba(255,107,43,0.12); }
+.certCard:hover::after { transform: scaleX(1); }
+
+.certTop { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.certIcon { font-size: 1.8rem; }
+.certYear {
+  font-family: var(--font-mono); font-size: 0.65rem;
+  letter-spacing: 0.1em; color: var(--orange);
+  border: 1px solid var(--orange-glow);
+  padding: 0.2rem 0.6rem; border-radius: 2px;
+}
+
+.certTitle {
+  font-family: var(--font-display); font-size: 1.05rem; font-weight: 700;
+  color: var(--white); margin-bottom: 0.3rem; line-height: 1.3;
+}
+.certIssuer {
+  font-family: var(--font-mono); font-size: 0.68rem;
+  color: var(--orange); margin-bottom: 0.8rem; letter-spacing: 0.05em;
+}
+.certDesc {
+  font-size: 0.82rem; color: var(--white-dim); line-height: 1.7; margin-bottom: 1rem;
+}
+.certTags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tag2 {
+  font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em;
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--glass-border); border-radius: 2px;
+  color: var(--white-dim);
+}
+
+.achieveBanner {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1px; border: 1px solid var(--glass-border);
+  border-radius: 8px; overflow: hidden; backdrop-filter: blur(12px);
+}
+.achieveItem {
+  padding: 2rem 1.5rem; text-align: center;
+  background: var(--glass);
+  transition: background 0.2s ease;
+}
+.achieveItem:hover { background: rgba(255,107,43,0.06); }
+.achieveVal {
+  font-family: var(--font-display); font-size: 2.4rem; font-weight: 900;
+  color: var(--orange); line-height: 1; margin-bottom: 0.5rem;
+}
+.achieveLabel {
+  font-family: var(--font-mono); font-size: 0.62rem;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--white-dim);
+}
+
+@media (max-width: 700px) {
+  .achieveBanner { grid-template-columns: 1fr 1fr; }
+  .certsGrid { grid-template-columns: 1fr; }
+}

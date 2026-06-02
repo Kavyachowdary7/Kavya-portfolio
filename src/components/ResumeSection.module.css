@@ -1,0 +1,88 @@
+.resumeSec {
+  position: relative; z-index: 2;
+  padding: 8rem 5vw;
+}
+.inner { max-width: 900px; margin: 0 auto; }
+
+.glassCard {
+  position: relative; overflow: hidden;
+  background: rgba(16,16,16,0.7);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 4rem 4rem;
+  backdrop-filter: blur(24px);
+  box-shadow: 0 0 80px rgba(255,107,43,0.07), 0 0 40px rgba(64,160,255,0.04);
+  text-align: center;
+}
+
+.bgGlow {
+  position: absolute; top: -40%; left: 50%; transform: translateX(-50%);
+  width: 600px; height: 400px;
+  background: radial-gradient(ellipse, rgba(255,107,43,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.tag {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 1.2rem; display: block;
+}
+.tag span { opacity: 0.5; margin-right: 0.5rem; }
+
+.heading {
+  font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 900; line-height: 1.1; color: var(--white); margin-bottom: 1.2rem;
+}
+.heading em { font-style: italic; color: var(--orange); }
+
+.sub {
+  font-size: 0.95rem; color: var(--white-dim); line-height: 1.8;
+  max-width: 600px; margin: 0 auto 2.5rem;
+}
+
+.highlights {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 0.8rem; margin-bottom: 3rem;
+}
+.highlight {
+  display: flex; align-items: center; gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: 24px; backdrop-filter: blur(8px);
+  font-size: 0.82rem; color: var(--white-dim);
+  transition: all 0.2s ease;
+}
+.highlight:hover { border-color: var(--orange); color: var(--white); }
+
+.actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+.downloadBtn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  text-decoration: none;
+  font-family: var(--font-ui); font-weight: 700;
+  font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 1rem 2.4rem;
+  background: var(--orange); color: var(--dark);
+  border-radius: 4px; transition: all 0.3s ease;
+  border: 1px solid var(--orange);
+}
+.downloadBtn:hover {
+  background: var(--orange-light); transform: translateY(-3px);
+  box-shadow: 0 12px 32px var(--orange-glow);
+}
+
+.viewBtn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  text-decoration: none;
+  font-family: var(--font-ui); font-weight: 600;
+  font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 1rem 2.4rem;
+  background: transparent; color: var(--white);
+  border: 1px solid var(--glass-border); border-radius: 4px;
+  backdrop-filter: blur(8px); transition: all 0.3s ease;
+}
+.viewBtn:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-3px); }
+
+@media (max-width: 600px) {
+  .glassCard { padding: 2.5rem 1.5rem; }
+}

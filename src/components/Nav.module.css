@@ -1,0 +1,50 @@
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 500;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.5rem 3rem;
+  transition: all 0.4s ease;
+}
+.scrolled {
+  background: rgba(8,8,8,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+  padding: 1rem 3rem;
+}
+.logo { display: flex; align-items: baseline; gap: 0.15rem; cursor: default; }
+.logoK { font-family: var(--font-display); font-size: 2rem; font-weight: 900; color: var(--orange); line-height: 1; }
+.logoText { font-family: var(--font-display); font-size: 1.3rem; font-weight: 400; color: var(--white); }
+.logoTag { font-family: var(--font-mono); font-size: 0.65rem; color: var(--orange); margin-left: 0.5rem; opacity: 0.7; }
+
+.links { display: flex; list-style: none; gap: 2.5rem; }
+.link {
+  background: none; border: none; cursor: none;
+  font-family: var(--font-ui); font-size: 0.78rem; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--white-dim);
+  transition: color 0.2s ease;
+  position: relative;
+}
+.link::after {
+  content: ''; position: absolute; bottom: -4px; left: 0; right: 0; height: 1px;
+  background: var(--orange); transform: scaleX(0); transition: transform 0.3s ease;
+  transform-origin: left;
+}
+.link:hover { color: var(--white); }
+.link:hover::after { transform: scaleX(1); }
+
+.burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: none; }
+.burger span { display: block; width: 24px; height: 1px; background: var(--white); transition: all 0.3s ease; }
+
+@media (max-width: 768px) {
+  .nav { padding: 1rem 1.5rem; }
+  .scrolled { padding: 0.8rem 1.5rem; }
+  .burger { display: flex; }
+  .links {
+    position: fixed; inset: 0; background: rgba(8,8,8,0.97);
+    flex-direction: column; align-items: center; justify-content: center;
+    gap: 2rem; transform: translateY(-100%); transition: transform 0.4s ease;
+    backdrop-filter: blur(20px);
+  }
+  .open { transform: translateY(0); }
+  .link { font-size: 1.1rem; }
+}

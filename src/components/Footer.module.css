@@ -1,0 +1,38 @@
+.footer {
+  position: relative; z-index: 2;
+  padding: 2.5rem 5vw;
+}
+.line {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--glass-border), transparent);
+  margin-bottom: 2.5rem;
+}
+.inner {
+  max-width: 1300px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+}
+.logoK { font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: var(--orange); }
+.logoText { font-family: var(--font-display); font-size: 1rem; font-weight: 400; color: var(--white); margin-left: 0.1rem; }
+.logo { margin-bottom: 0.3rem; }
+.role { font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.1em; color: var(--orange); margin-bottom: 0.3rem; }
+.copy { font-size: 0.75rem; color: var(--white-dim); opacity: 0.4; }
+
+.center { text-align: center; }
+.centerLine { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; justify-content: center; }
+.mono { font-family: var(--font-mono); font-size: 0.68rem; color: var(--white-dim); opacity: 0.4; letter-spacing: 0.05em; }
+.heart { color: var(--orange); font-size: 0.9rem; }
+
+.backTop {
+  cursor: none; display: flex; align-items: center; gap: 0.4rem;
+  font-family: var(--font-mono); font-size: 0.65rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  color: var(--white-dim); padding: 0.6rem 1.2rem; border-radius: 24px;
+  transition: all 0.2s ease;
+}
+.backTop:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-2px); }
+
+@media (max-width: 700px) {
+  .inner { flex-direction: column; text-align: center; align-items: center; }
+  .center { display: none; }
+}

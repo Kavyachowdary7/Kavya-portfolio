@@ -1,0 +1,80 @@
+.contact {
+  position: relative; z-index: 2;
+  padding: 8rem 5vw 6rem;
+}
+.inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1.2fr;
+  gap: 6rem; align-items: start;
+}
+.tag {
+  font-family: var(--font-mono); font-size: 0.7rem;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 1.2rem; display: block;
+}
+.tag span { opacity: 0.5; margin-right: 0.5rem; }
+.heading {
+  font-family: var(--font-display); font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 900; line-height: 1.1; color: var(--white); margin-bottom: 1.5rem;
+}
+.heading em { font-style: italic; color: var(--orange); }
+.body { font-size: 0.9rem; color: var(--white-dim); line-height: 1.8; margin-bottom: 1rem; }
+
+.contactGrid { display: flex; flex-direction: column; gap: 0.8rem; margin-bottom: 1.2rem; }
+
+.contactCard {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1.1rem 1.4rem;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: 6px; backdrop-filter: blur(12px);
+  transition: all 0.25s ease;
+}
+.contactCard:hover { border-color: var(--orange-glow); transform: translateX(4px); }
+
+.contactIcon {
+  width: 40px; height: 40px; border-radius: 8px;
+  background: var(--orange-dim); border: 1px solid var(--orange-glow);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--orange); flex-shrink: 0;
+}
+.contactInfo { flex: 1; min-width: 0; }
+.contactLabel {
+  font-family: var(--font-mono); font-size: 0.6rem;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--orange); margin-bottom: 0.2rem;
+}
+.contactValue {
+  font-size: 0.85rem; color: var(--white);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.contactActions { display: flex; gap: 0.4rem; flex-shrink: 0; }
+.actionBtn {
+  cursor: none; width: 30px; height: 30px;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: 4px; color: var(--white-dim);
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; transition: all 0.2s ease;
+}
+.actionBtn:hover { border-color: var(--orange); color: var(--orange); }
+
+.availBanner {
+  display: flex; align-items: center; gap: 0.7rem;
+  padding: 0.9rem 1.4rem;
+  background: rgba(255,107,43,0.06);
+  border: 1px solid rgba(255,107,43,0.2);
+  border-radius: 24px; backdrop-filter: blur(8px);
+  font-size: 0.8rem; color: var(--white-dim);
+}
+.availDot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #4CAF50; flex-shrink: 0;
+  box-shadow: 0 0 8px rgba(76,175,80,0.5);
+  animation: blink 2s ease infinite;
+}
+@keyframes blink {
+  0%,100% { opacity: 1; } 50% { opacity: 0.4; }
+}
+
+@media (max-width: 900px) {
+  .inner { grid-template-columns: 1fr; gap: 3rem; }
+}

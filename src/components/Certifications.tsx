@@ -4,9 +4,9 @@ import styles from "./Certifications.module.css";
 
 const certs = [
   {
-    title: "Software Testing & QA Fundamentals",
-    issuer: "Self-Learning & Industry Practice",
-    year: "2024",
+    title: "Manual Testing ",
+    issuer: "Buzops",
+    year: "2026",
     icon: "🧪",
     tags: ["SDLC","STLC","Test Design","Defect Life Cycle"],
     desc: "Comprehensive understanding of testing methodologies, defect lifecycle management, and quality assurance principles applied in production environments.",
@@ -20,20 +20,20 @@ const certs = [
     desc: "Hands-on automation expertise gained through building a full end-to-end test suite for a live e-commerce platform using Selenium WebDriver and Python.",
   },
   {
-    title: "API Testing with Postman",
-    issuer: "Practical QA Experience",
-    year: "2025",
-    icon: "📡",
-    tags: ["Postman","REST API","Request Validation","Response Testing"],
-    desc: "Practical API testing skills covering request/response validation, authentication flows, and environment management in Postman.",
+    title: "python certification",
+    issuer: "Freecodecamp",
+    year: "2026",
+    icon: "🐍",
+    tags: ["Python","oops","Automation","Data structures"],
+    desc: "Covered core Python programming fundamentals including data structures, functions, OOP concepts, and scripting — applied to writing automation scripts for Selenium-based testing.",
   },
   {
-    title: "Agile & Scrum for QA",
-    issuer: "Buzops — On-the-Job Training",
-    year: "2025",
-    icon: "⚡",
-    tags: ["Agile","Scrum","Sprint Planning","Azure DevOps"],
-    desc: "Applied Agile methodology in active sprint cycles at Buzops — participating in sprint planning, daily standups, and retrospectives alongside cross-functional teams.",
+    title: "Generative AI for QA Professionals",
+    issuer: "Udemy",
+    year: "2026",
+    icon: "🤖",
+    tags: ["Gen AI","AI","NLP","Prompt Engineering"],
+    desc: "Covered practical applications of Generative AI in software testing, including using AI tools to assist with test case generation, test data creation, and improving QA productivity.",
   },
 ];
 

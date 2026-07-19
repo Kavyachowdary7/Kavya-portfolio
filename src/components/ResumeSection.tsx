@@ -45,7 +45,7 @@ export default function ResumeSection() {
 
           <div className={styles.highlights} data-reveal style={{opacity:0,transform:"translateY(20px)"}}>
             {[
-              { icon: "🔍", text: "1+ Year QA Experience at Buzops" },
+              { icon: "🔍", text: "Internship QA Experience at Buzops" },
               { icon: "🤖", text: "Selenium + Python Automation" },
               { icon: "☁️", text: "Azure DevOps & Agile" },
               { icon: "🎓", text: "B.Tech IT — CGPA 7.68" },

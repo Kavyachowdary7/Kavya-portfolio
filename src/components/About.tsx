@@ -43,7 +43,7 @@ export default function About() {
             Passionate about<br /><em>Quality</em>, by design.
           </h2>
           <p data-reveal className={styles.body} style={{opacity:0,transform:"translateY(20px)"}}>
-            I'm Kavya Sri Eluri, a Quality Assurance Analyst with over a year of hands-on experience in Manual Testing for web and mobile applications. I specialize in ensuring software reliability through rigorous testing practices rooted in deep understanding of SDLC and Agile methodologies.
+            I'm Kavya Sri Eluri, a Quality Assurance Analyst with hands-on experience in Manual Testing for web and mobile applications I specialize in ensuring software reliability through rigorous testing practices rooted in deep understanding of SDLC and Agile methodologies.
           </p>
           <p data-reveal className={styles.body} style={{opacity:0,transform:"translateY(20px)"}}>
             My journey began with a B.Tech in Information Technology from Sri Mittapalli College of Engineering (CGPA: 7.68), where I graduated in 2024. Since then I've been building expertise in test case design, defect tracking, and automation — with a strong focus on Selenium, Python, and modern QA toolchains.
@@ -87,10 +87,10 @@ export default function About() {
               </div>
             </div>
             <div className={styles.profileInfo}>
-              <div className={styles.infoRow}><span>📍</span><span>Hyderabad, India</span></div>
-              <div className={styles.infoRow}><span>📧</span><span>kavyasrieluril@gmail.com</span></div>
+              <div className={styles.infoRow}><span>📍</span><span>Banglore,India</span></div>
+              <div className={styles.infoRow}><span>📧</span><span>kavya.eluri@wipro.com</span></div>
               <div className={styles.infoRow}><span>📱</span><span>+91-8008048974</span></div>
-              <div className={styles.infoRow}><span>💼</span><span>Jan 2025 – Jan 2026</span></div>
+              <div className={styles.infoRow}><span>💼</span><span>Jun 2025 – Feb 2026</span></div>
             </div>
           </div>
         </div>

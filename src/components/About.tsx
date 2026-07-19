@@ -26,9 +26,9 @@ export default function About() {
   }, []);
 
   const stats = [
-    { val: "1+", label: "Year Experience" },
+    { val: "300+", label: "Bugs logged" },
     { val: "2", label: "Core Projects" },
-    { val: "100+", label: "Test Cases Written" },
+    { val: "200+", label: "Test Cases Written" },
     { val: "0", label: "Bugs Escaped :)" },
   ];
 

@@ -4,20 +4,26 @@ import styles from "./Skills.module.css";
 
 const skills = [
   { name: "Manual Testing", icon: "🔍", level: 90, cat: "Testing" },
-  { name: "Selenium WebDriver", icon: "🤖", level: 78, cat: "Automation" },
-  { name: "Python", icon: "🐍", level: 75, cat: "Automation" },
-  { name: "API Testing (Postman)", icon: "📡", level: 72, cat: "Testing" },
-  { name: "Azure DevOps (ADO)", icon: "☁️", level: 82, cat: "Tools" },
-  { name: "Jira", icon: "📋", level: 80, cat: "Tools" },
-  { name: "Git & GitHub", icon: "🌿", level: 74, cat: "Tools" },
-  { name: "SQL / MySQL / Oracle", icon: "🗄️", level: 70, cat: "Database" },
-  { name: "SDLC / STLC", icon: "♻️", level: 88, cat: "Process" },
+  { name: "Backend Testing", icon: "🛠️", level: 75, cat: "Testing" },
+  { name: "API Testing (Postman)", icon: "📡", level: 78, cat: "Testing" },
   { name: "Regression Testing", icon: "🔄", level: 85, cat: "Testing" },
   { name: "Smoke & Sanity Testing", icon: "💨", level: 87, cat: "Testing" },
+  { name: "Salesforce Testing", icon: "☁️", level: 70, cat: "Testing" },
+  { name: "Stripe / Square / PayPal", icon: "💳", level: 75, cat: "Payments" },
+  { name: "QBO & Jobber", icon: "🧾", level: 70, cat: "Payments" },
+  { name: "Jira", icon: "📋", level: 80, cat: "Tools" },
+  { name: "Azure DevOps (ADO)", icon: "🚀", level: 82, cat: "Tools" },
+  { name: "Git & GitHub", icon: "🌿", level: 74, cat: "Tools" },
+  { name: "SQL / MySQL / Oracle", icon: "🗄️", level: 70, cat: "Database" },
+  { name: "MongoDB (Basic)", icon: "🍃", level: 50, cat: "Database" },
+  { name: "Python (Basic)", icon: "🐍", level: 50, cat: "Basics" },
+  { name: "AI (Basic)", icon: "🤖", level: 45, cat: "Basics" },
+  { name: "SDLC / STLC", icon: "♻️", level: 88, cat: "Process" },
   { name: "Agile / Scrum", icon: "⚡", level: 80, cat: "Process" },
 ];
 
-const cats = ["All","Testing","Automation","Tools","Database","Process"];
+const cats = ["All", "Testing", "Payments", "Tools", "Database", "Basics", "Process"];
+
 
 export default function Skills() {
   const sectionRef = useRef<HTMLElement>(null);

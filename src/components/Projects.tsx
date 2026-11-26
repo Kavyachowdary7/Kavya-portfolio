@@ -78,6 +78,25 @@ const projects = [
     outcomes: ["Financial report accuracy at 100%", "All payment types validated across edge cases", "Defect-free payout release achieved"],
     color: "#40A0FF",
   },
+  {
+    id: "05",
+    name: "HIBU",
+    tagline: "Ensuring quality across digital marketing and customer management workflows",
+    tech: ["Manual Testing", "Functional Testing", "Regression Testing", "Salesforce", "API Testing", "Postman", "Jira"],
+    type: "Functional & Backend Testing",
+    status: "In Progress",
+    repo: null,
+    description: "Hibu is a digital marketing company that provides online marketing and customer management solutions to small businesses. As a Quality Analyst at Wipro, I test customer-facing and internal workflows, including Salesforce-based processes, to keep them accurate and stable across releases.",
+    responsibilities: [
+      "Analyzed requirements and created functional and regression test cases",
+      "Performed Salesforce testing to validate business workflows",
+      "Carried out backend and API testing using Postman with database validation",
+      "Logged and tracked defects in Jira until resolution",
+      "Supported release validation and collaborated with developers and BAs",
+    ],
+    outcomes: ["Stable, defect-tracked releases", "Workflows validated across Salesforce, API and database layers"],
+    color: "#40A0FF",
+  },
 ];
 
 export default function Projects() {

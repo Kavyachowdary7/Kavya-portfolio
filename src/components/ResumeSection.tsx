@@ -44,12 +44,14 @@ export default function ResumeSection() {
           </p>
 
           <div className={styles.highlights} data-reveal style={{opacity:0,transform:"translateY(20px)"}}>
-            {[
-              { icon: "🔍", text: "Internship at Buzops" },
-              { icon: "🤖", text: "Selenium + Python Automation" },
-              { icon: "☁️", text: "Azure DevOps & Agile" },
-              { icon: "🎓", text: "B.Tech IT — CGPA 7.68" },
-            ].map(h => (
+              {[
+                { icon: "💼", text: "Quality Analyst at Wipro" },
+                { icon: "🔍", text: "1 Year of QA at Buzops" },
+                { icon: "🔌", text: "API & Backend Testing" },
+                { icon: "💳", text: "Payments & Salesforce Testing" },
+                { icon: "☁️", text: "Jira, Azure DevOps & Agile" },
+                { icon: "🎓", text: "B.Tech IT – CGPA 7.68" },
+              ].map(h => (
               <div key={h.text} className={styles.highlight}>
                 <span>{h.icon}</span>
                 <span>{h.text}</span>

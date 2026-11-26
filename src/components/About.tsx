@@ -26,9 +26,9 @@ export default function About() {
   }, []);
 
   const stats = [
-    { val: "300+", label: "Bugs logged" },
-    { val: "2", label: "Core Projects" },
-    { val: "200+", label: "Test Cases Written" },
+    { val: "500+", label: "Bugs logged" },
+    { val: "4", label: "Core Projects" },
+    { val: "500+", label: "Test Cases Written" },
     { val: "0", label: "Bugs Escaped :)" },
   ];
 
@@ -46,10 +46,10 @@ export default function About() {
             I'm Kavya Sri Eluri, a Quality Assurance Analyst with hands-on experience in Manual Testing for web and mobile applications I specialize in ensuring software reliability through rigorous testing practices rooted in deep understanding of SDLC and Agile methodologies.
           </p>
           <p data-reveal className={styles.body} style={{opacity:0,transform:"translateY(20px)"}}>
-            My journey began with a B.Tech in Information Technology from Sri Mittapalli College of Engineering (CGPA: 7.68), where I graduated in 2024. Since then I've been building expertise in test case design, defect tracking, and automation — with a strong focus on Selenium, Python, and modern QA toolchains.
+            My journey began with a B.Tech in Information Technology from Sri Mittapalli College of Engineering (CGPA: 7.68), where I graduated in 2024. Since then I've been building expertise in test case design, defect tracking, and automation — with a strong focus on modern QA toolchains.
           </p>
           <p data-reveal className={styles.body} style={{opacity:0,transform:"translateY(20px)"}}>
-            Beyond manual testing, I'm deeply enthusiastic about automation — having contributed to real-world automation projects including end-to-end testing of e-commerce flows using Selenium, Python, and industry-standard frameworks.
+            Beyond manual testing, I'm keen on API and backend testing, with hands-on experience in Postman, payment gateway validation and database verification, and basic knowledge of Python and AI
           </p>
           <div data-reveal className={styles.education} style={{opacity:0,transform:"translateY(20px)"}}>
             <h3 className={styles.eduTitle}>Education</h3>
@@ -83,14 +83,15 @@ export default function About() {
               <div className={styles.profileAvatar}>KE</div>
               <div>
                 <div className={styles.profileName}>Kavya Sri Eluri</div>
-                <div className={styles.profileRole}>Quality Analyst · Buzops</div>
+                <div className={styles.profileRole}>Quality Analyst · Wipro . Buzops</div>
               </div>
             </div>
             <div className={styles.profileInfo}>
-              <div className={styles.infoRow}><span>📍</span><span>Banglore,India</span></div>
-              <div className={styles.infoRow}><span>📧</span><span>kavya.eluri@wipro.com</span></div>
+              <div className={styles.infoRow}><span>📍</span><span>Hyderabad,India</span></div>
+              <div className={styles.infoRow}><span>📧</span><span>kavyasrieluri1@gmail.com</span></div>
               <div className={styles.infoRow}><span>📱</span><span>+91-8008048974</span></div>
-              <div className={styles.infoRow}><span>💼</span><span>Jun 2025 – Feb 2026</span></div>
+              <div className={styles.infoRow}><span>💼</span><span>wipro . Jun 2026 – present</span></div>
+              <div className={styles.infoRow}><span>💼</span><span>Buzops Jan 2025 – Jan 2026</span></div>
             </div>
           </div>
         </div>

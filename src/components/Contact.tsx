@@ -37,15 +37,15 @@ export default function Contact() {
   const contactItems = [
     {
       label: "Email",
-      value: "kavya.eluri@wipro.com",
+      value: "kavyasrieluri1@gmail.com",
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
           <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
           <polyline points="22,6 12,13 2,6"/>
         </svg>
       ),
-      action: () => copy("kavya.eluri@wipro.com", "Email"),
-      href: "mailto:kavya.eluri@wipro.com",
+      action: () => copy("kavyasrieluri1@gmail.com", "Email"),
+      href: "mailto:kavyasrieluri1@gmail.com",
     },
     {
       label: "Phone",
@@ -83,14 +83,14 @@ export default function Contact() {
     },
     {
       label: "Location",
-      value: "Banglore, India",
+      value: "Hyderabad, India",
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
           <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
           <circle cx="12" cy="10" r="3"/>
         </svg>
       ),
-      action: () => copy("Banglore, India", "Location"),
+      action: () => copy("Hyderabad, India", "Location"),
       href: null,
     },
   ];
@@ -106,7 +106,7 @@ export default function Contact() {
             Let's build something<br /><em>quality</em> together.
           </h2>
           <p className={styles.body} data-reveal style={{opacity:0,transform:"translateY(20px)"}}>
-            I'm actively seeking QA Automation and Software Testing opportunities. Whether it's a full-time role, freelance collaboration, or just a conversation about quality engineering — I'm all ears.
+            I'm actively seeking Software Testing and QA opportunities, including API and backend testing. Whether it's a full-time role, a freelance collaboration, or just a conversation about quality engineering, I'd love to connect.
           </p>
           <p className={styles.body} data-reveal style={{opacity:0,transform:"translateY(20px)"}}>
             Drop me a message and I'll respond within 24 hours.
@@ -153,7 +153,7 @@ export default function Contact() {
 
           <div className={styles.availBanner} data-reveal style={{opacity:0,transform:"translateY(20px)"}}>
             <span className={styles.availDot} />
-            <span>Open to QA / Automation roles — available immediately</span>
+            <span>Open to QA / AI Testing roles — available immediately</span>
           </div>
         </div>
       </div>

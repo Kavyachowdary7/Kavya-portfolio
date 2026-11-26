@@ -41,7 +41,7 @@ const achievements = [
   { val: "4+", label: "Modules Tested End-to-End" },
   { val: "100%", label: "Release Quality — Zero Escapes" },
   { val: "2", label: "Platforms (Web & Mobile)" },
-  { val: "∞", label: "Curiosity for Automation" },
+  { val: "∞", label: "Curiosity for Automation & AI Testing" },
 ];
 
 export default function Certifications() {

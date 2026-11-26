@@ -98,10 +98,10 @@ export default function Hero() {
           <em>Eluri</em>
         </h1>
         <p ref={subtitleRef} className={styles.subtitle}>
-          Quality Analyst &nbsp;·&nbsp; Automation Testing Enthusiast &nbsp;·&nbsp; Selenium &amp; Python
+          Quality Analyst &nbsp;·&nbsp; salesforce Testing &nbsp;·&nbsp; API &amp; Backend Testing
         </p>
         <div ref={badgesRef} className={styles.badges}>
-          {["Manual Testing","Selenium","Python","Azure DevOps","Jira","SQL"].map(b => (
+          {["Manual Testing","Salesforce Testing","API Testing","AI Testing", "Backend Testing","Python","Azure DevOps","Jira","SQL"].map(b => (
             <span key={b} className={styles.badge}>{b}</span>
           ))}
         </div>

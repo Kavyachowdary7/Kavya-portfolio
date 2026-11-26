@@ -13,7 +13,7 @@ export default function Footer() {
             <span className={styles.logoK}>K</span>
             <span className={styles.logoText}>avya Sri Eluri</span>
           </div>
-          <p className={styles.role}>Quality Analyst · Automation Testing Enthusiast</p>
+          <p className={styles.role}>Quality Analyst · API and Backend Testing </p>
           <p className={styles.copy}>© {new Date().getFullYear()} All rights reserved.</p>
         </div>
 
